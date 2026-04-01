@@ -138,7 +138,7 @@ class RustLexer(RegexLexer):
             (r'(?s)b?r(#*)".*?"\1', String),
 
             # Lifetime names
-            (r"'", Operator, 'lifetime'),
+            (r"'", Operator.Lifetime, 'lifetime'),
 
             # Operators and Punctuation
             (r'\.\.=?', Operator),
